@@ -4,8 +4,7 @@
 
 **Live Demo:** [Link coming after deployment]  
 
-**Founder:** Hoang Nguyen - Business Analytics & Information Management, Purdue University
-
+**Founder:** Hoang Nguyen
 ---
 
 ## The Problem
