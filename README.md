@@ -1,15 +1,17 @@
 # FinTin Budget Advisor App
 
-> An LLM-integrated personal finance Progressive Web App that helps college students conveniently track income, expenses, and progress towards their set savings goals, integrated with measurable progress visualizations and weekly personalized advice from an integrated LLM (Gemini API by Google), all on their mobile devices.
+**Founder:** Hoang Nguyen
 
 **Live Demo:** [Link coming after deployment]  
 
-**Founder:** Hoang Nguyen
+
+> An LLM-integrated personal finance Progressive Web App that helps college students conveniently track income, expenses, and progress towards their set savings goals, integrated with measurable progress visualizations and weekly personalized advice from an integrated LLM (Gemini API by Google), all on their mobile devices.
+
 ---
 
 ## The Problem
 
-[Will fill this in on Day 29. 2–3 sentences.]
+[Will be filled upon the app launch.]
 
 ## The Solution
 
